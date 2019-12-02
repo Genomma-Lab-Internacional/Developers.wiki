@@ -128,5 +128,7 @@ Entidad Relación generada en _Qlik Sense_
 El dashboard se encuentra en _Qlik sense_ Hub en: `https://172.16.20.81/hub/my/work`  
 
 En el área Work con el nombre IMS_PRB para cargar la información del dashboard ingresar a data load editor  modificar la variable VerID por la versión que se cargara y clic en load data ->  
+
+
  
 Verificar que la información se cargó correctamente en el filtro Año. 
