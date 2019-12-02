@@ -22,5 +22,5 @@ Cargar la aplicación con `Load Data`.
 
 [https://172.16.20.81/qmc/apps](https://172.16.20.81/qmc/apps)
 
-Seleccionar la aplicación y Publicarla  seleccionar el `Stream Everyone`.
+Seleccionar la aplicación y publicarla  seleccionar el `Stream Everyone`.
 
