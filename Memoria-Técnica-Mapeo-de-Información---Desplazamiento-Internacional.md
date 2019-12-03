@@ -40,28 +40,59 @@ El material contenido en este documento tiene información confidencial que pert
 
 ## MAPEO DE INFORMACIÓN POR PAÍS
 
-USA. Cuenta actualmente con información de 8 clientes activos:
+**USA** Cuenta actualmente con información de 8 clientes activos:
 Servidor: `SFEDWH01`
 Database: `Gnm_MasterOp`
 
-**CARICAM.** Cuenta con información de 59 clientes activos en 7 países:
+![Tabla Desplazamiento USA](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento1.JPG)
+
+**CARICAM** Cuenta con información de 59 clientes activos en 7 países:
 
 Servidor: **No Creado**
+
 Database: **No Creado**
+
+![Tabla Desplazamiento CARICAM](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento2.JPG)
+
+![Tabla Desplazamiento ElSalvador](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento3.JPG)
+
+![Tabla Desplazamiento Honduras](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento4.JPG)
+
+![Tabla Desplazamiento CostaRica](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento5.JPG)
+
+![Tabla Desplazamiento Nicaragua](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento6.JPG)
+
+![Tabla Desplazamiento Panama](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento7.JPG)
+
+![Tabla Desplazamiento RepDominicana](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento8.JPG)
 
 **Colombia** Cuenta con información de 22 clientes activos:
 
+![Tabla Desplazamiento Colombia](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento9.JPG)
+
 **Perú** Cuenta con información 10 clientes activos:
+
+![Tabla Desplazamiento Peru](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento10.JPG)
 
 **Ecuador** Cuenta con información 10 clientes activos:
 
+![Tabla Desplazamiento Ecuador](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento11.JPG)
+
 **Brasil** Cuenta con información 18 clientes activos, ninguno dado de alta todavía en la estructura Genomma:
+
+![Tabla Desplazamiento Brasil](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento12.JPG)
 
 **Argentina** Cuenta con información 12 clientes activos
 
+![Tabla Desplazamiento Argentina](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento13.JPG)
+
 **Chile** Cuenta con información 8 clientes activos
 
+![Tabla Desplazamiento Chile](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento14.JPG)
+
 **Cono Sur** Cuenta con información 8 clientes activos
+
+![Tabla Desplazamiento ConoSur](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamiento15.JPG)
 
 ## Catalogos GLI
 
@@ -82,6 +113,12 @@ Table: `[GnmPreciosxCadenaHist]` : Matriz de precios cadena producto presentaci�
 `[Semana]`: Semana Número calendario interno
 
 `[Año]`: Año Número calendario interno
+
+![General](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamientogeneral.JPG)
+
+![Productos](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamientoproductos.JPG)
+
+![Sucursales](https://genommalabimages.s3.amazonaws.com/mapatabladesplazamientosucursales.JPG)
 
 * ### Calendario Interno
 
