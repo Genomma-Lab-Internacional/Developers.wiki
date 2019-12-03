@@ -124,11 +124,16 @@ v
 **Nota:** La variable VerID es la versión de información que se consultara cada que se carga el disco mensualmente se genera un nuevo VerID.
 
 Entidad Relación generada en _Qlik Sense_ 
+
+![Manual Dashborad QlikSense](https://genommalabimages.s3.amazonaws.com/manualdashboard1.jpg)
  
 El dashboard se encuentra en _Qlik sense_ Hub en: `https://172.16.20.81/hub/my/work`  
 
-En el área Work con el nombre IMS_PRB para cargar la información del dashboard ingresar a data load editor  modificar la variable VerID por la versión que se cargara y clic en load data ->  
+En el área Work con el nombre IMS_PRB para cargar la información del dashboard ingresar a data load editor  modificar la variable `VerID` por la versión que se cargara y click en load data
 
+![Load Data button](https://genommalabimages.s3.amazonaws.com/manualdashboardloaddata.jpg)
 
- 
-Verificar que la información se cargó correctamente en el filtro Año. 
+Verificar que la información se cargó correctamente en el filtro Año.
+
+![Graficas aplicando filtros](https://genommalabimages.s3.amazonaws.com/manualdashboardgraficas.png)
+
